@@ -102,7 +102,7 @@ int main() {
         return a + b;
     };
     auto complex_operation = [](double a, double b) {
-        return cos(a) * sin(a) + sin(b);
+        return a + log(abs(b) + 1.0) * sin(b);
     };
 
     random_device r;
